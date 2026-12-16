@@ -1,0 +1,12 @@
+*.exe
+*.obj
+*.map
+/node_modules/
+/min.hlsl
+/compiler.log
+/*.bin
+/frame*.rgba
+/f[0-9]*.png
+/f-*.png
+/sheet.png
+/score.pcm
